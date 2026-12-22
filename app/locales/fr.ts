@@ -453,12 +453,6 @@ export const fr = {
         position: "Direction, Partenariats",
         intro: "Étudiante en informatique",
       },
-      32: {
-        name: "Alisa Ignatina",
-        position: "Direction, Événements",
-        intro:
-          "Étudiante en science des données passionnée par la conception d'expériences engageantes et mémorables pour les participants.",
-      },
       33: {
         name: "Ashley Samerev",
         position: "Direction, Événements",
@@ -474,6 +468,27 @@ export const fr = {
         position: "Direction, Interne",
         intro:
           "Étudiant à la maîtrise en génie logiciel passionné par les technologies logicielles et toujours intéressé par l’organisation d’événements technologiques exceptionnels !",
+      },
+      36: {
+        name: "Santiago Garcia",
+        position: "Direction, Marketing",
+        intro:
+          "Étudiant en génie logiciel passionné par les technologies émergentes et leur potentiel d’avoir un impact positif sur le monde. J’explore actuellement le développement mobile et l’intelligence artificielle, avec un intérêt particulier pour la création de solutions qui répondent à des problèmes concrets et améliorent la vie des gens.",
+      },
+      37: {
+        name: "Agnes Wei",
+        position: "Direction, Événements",
+        intro: "Étudiante en informatique.",
+      },
+      38: {
+        name: "Mahima Chowdhury",
+        position: "Direction, Événements",
+        intro: "Étudiante en informatique.",
+      },
+      39: {
+        name: "Yousif Hanano",
+        position: "Direction, Logistique",
+        intro: "Étudiant en études urbaines.",
       },
     },
   },
