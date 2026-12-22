@@ -439,12 +439,6 @@ export const en = {
         position: "Director of Sponsorship",
         intro: "Computer Science student",
       },
-      32: {
-        name: "Alisa Ignatina",
-        position: "Director of Events",
-        intro:
-          "Data Science student passionate about designing engaging, memorable experiences for participants.",
-      },
       33: {
         name: "Ashley Samerev",
         position: "Director of Events",
@@ -459,6 +453,27 @@ export const en = {
         name: "Ahmed Fakhir",
         position: "Director, Internal",
         intro: "Software Engineering Master student passionate about software technologies and always interested to organize amazing software events!",
+      },
+      36: {
+        name: "Santiago Garcia",
+        position: "Director of Marketing",
+        intro:
+          "Software Engineering student passionate about emerging technologies and their potential to make a positive impact on the world. Currently exploring mobile development and artificial intelligence, with a particular interest in building solutions that address real-world problems and improve people's lives.",
+      },
+      37: {
+        name: "Agnes Wei",
+        position: "Director of Events",
+        intro: "Computer Science student.",
+      },
+      38: {
+        name: "Mahima Chowdhury",
+        position: "Director of Events",
+        intro: "Computer Science student.",
+      },
+      39: {
+        name: "Yousif Hanano",
+        position: "Director of Logistics",
+        intro: "Urban Studies student.",
       },
     },
   },

@@ -141,6 +141,17 @@ export const getTeamMembers = (t: TranslationObject): TeamMember[] => [
         },
     },
     {
+        id: 36,
+        name: "Santiago Garcia",
+        position: t.TeamMember.members[36].position,
+        intro: t.TeamMember.members[36].intro,
+        imageSrc: "/imgs/team/santiago-garcia.webp",
+        socials: {
+            linkedin: "https://www.linkedin.com/in/santiago-garcia--/",
+            github: "https://github.com/santiagu-gap",
+        },
+    },
+    {
         id: 14,
         name: "Alexandra Siganos",
         position: t.TeamMember.members[14].position,
@@ -169,6 +180,13 @@ export const getTeamMembers = (t: TranslationObject): TeamMember[] => [
         socials: {
             linkedin: "https://www.linkedin.com/in/julien-halde",
         },
+    },
+    {
+        id: 39,
+        name: "Yousif Hanano",
+        position: t.TeamMember.members[39].position,
+        intro: t.TeamMember.members[39].intro,
+        imageSrc: "/imgs/team/placeholder-hackconcordia.webp",
     },
     {
         id: 17,
@@ -258,7 +276,7 @@ export const getTeamMembers = (t: TranslationObject): TeamMember[] => [
         name: "Antoine Dufour",
         position: t.TeamMember.members[25].position,
         intro: t.TeamMember.members[25].intro,
-        imageSrc: "/imgs/team/antoine-dufour.webp",
+        imageSrc: "/imgs/team/antoine-dufour-2026.webp",
         socials: {
             linkedin: "https://www.linkedin.com/in/antoine-charles-dufour",
         },
@@ -324,18 +342,6 @@ export const getTeamMembers = (t: TranslationObject): TeamMember[] => [
         },
     },
     {
-        id: 32,
-        name: "Alisa Ignatina",
-        position: t.TeamMember.members[32].position,
-        intro: t.TeamMember.members[32].intro,
-        imageSrc: "/imgs/team/alisa-ignatina.webp",
-        socials: {
-            linkedin: "https://www.linkedin.com/in/alisa-ignatina",
-            github: "https://github.com/alisaign",
-            instagram: "https://www.instagram.com/alisaa_ign?igsh=dDRpcW0ydmI0d2Fp",
-        },
-    },
-    {
         id: 33,
         name: "Ashley Samerev",
         position: t.TeamMember.members[33].position,
@@ -354,6 +360,20 @@ export const getTeamMembers = (t: TranslationObject): TeamMember[] => [
         socials: {
             linkedin: "https://www.linkedin.com/in/luellamailloux/",
         },
+    },
+    {
+        id: 37,
+        name: "Agnes Wei",
+        position: t.TeamMember.members[37].position,
+        intro: t.TeamMember.members[37].intro,
+        imageSrc: "/imgs/team/agnes-wei.webp",
+    },
+    {
+        id: 38,
+        name: "Mahima Chowdhury",
+        position: t.TeamMember.members[38].position,
+        intro: t.TeamMember.members[38].intro,
+        imageSrc: "/imgs/team/mahima-chowdhury.webp",
     },
     {
         id: 35,
