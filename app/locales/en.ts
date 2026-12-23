@@ -1,3 +1,6 @@
+const johnMolsonBuilding = "Concordia University (John Molson Building)";
+const johnMolsonBuildingAddress = "1450 Guy Street, Montreal, QC";
+
 export const en = {
   Header: {
     home: "Home",
@@ -41,7 +44,7 @@ export const en = {
           "We believe the best way to learn is by building. ConUHacks is designed to ignite innovation through collaboration. In just one day, teams turn ideas into working prototypes, gaining hands-on experience and building meaningful connections along the way. It’s not just about winning — it’s about exploration, resilience, and growth. Every year, hundreds of students gather in downtown Montreal for 24 hours of creativity, coding, and caffeine. ConUHacks is Concordia’s flagship hackathon — a student-run tech event where developers, designers, and dreamers team up to solve real-world challenges. From first-time hackers to seasoned coders, everyone is welcome.",
         others: {
           date: "February 6-7, 2027",
-          location: "Concordia University, Montreal",
+          location: `${johnMolsonBuilding}, ${johnMolsonBuildingAddress}`,
           duration: "24 hours",
           theme: "Innovation and Collaboration",
           registration: "Open Now",
@@ -505,6 +508,8 @@ export const en = {
       concordia_address: "Concordia University, Montreal",
       jmsb: "Concordia University (John Molson MB)",
       jmsb_address: "1455 Boulevard de Maisonneuve, Montreal",
+      johnMolsonBuilding,
+      johnMolsonBuildingAddress,
       hall: "H-1011 (Hall Building, SGW Campus)",
       hallBuilding: "Hall Building, SGW Campus",
       floor: "H-1032 (10th floor)",

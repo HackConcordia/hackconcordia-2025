@@ -92,6 +92,8 @@ export type TranslationObject = {
             concordia_address: string;
             jmsb: string;
             jmsb_address: string;
+            johnMolsonBuilding: string;
+            johnMolsonBuildingAddress: string;
             hall: string;
             hallBuilding: string;
             floor: string;

@@ -132,8 +132,8 @@ export const getUpcomingEvents = (t: TranslationObject): Event[] => [
     title: t.UpcomingEvents.events[6].title,
     type: t.UpcomingEvents.events[6].type,
     time: t.UpcomingEvents.time.conuhacksDays,
-    location: t.UpcomingEvents.address.jmsb,
-    address: t.UpcomingEvents.address.jmsb_address,
+    location: t.UpcomingEvents.address.johnMolsonBuilding,
+    address: t.UpcomingEvents.address.johnMolsonBuildingAddress,
     link: "https://conuhacks.io/",
   },
   // {

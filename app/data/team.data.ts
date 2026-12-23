@@ -186,7 +186,7 @@ export const getTeamMembers = (t: TranslationObject): TeamMember[] => [
         name: "Yousif Hanano",
         position: t.TeamMember.members[39].position,
         intro: t.TeamMember.members[39].intro,
-        imageSrc: "/imgs/team/placeholder-hackconcordia.webp",
+        imageSrc: "/imgs/team/yousif-hanano.webp",
     },
     {
         id: 17,
