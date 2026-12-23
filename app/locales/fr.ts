@@ -1,3 +1,6 @@
+const johnMolsonBuilding = "Université Concordia (pavillon John-Molson)";
+const johnMolsonBuildingAddress = "1450, rue Guy, Montréal (QC)";
+
 export const fr = {
   Header: {
     home: "Accueil",
@@ -40,7 +43,7 @@ export const fr = {
           "Nous croyons que l’apprentissage passe avant tout par l’action. ConUHacks est pensé pour éveiller l’innovation grâce au travail d’équipe. En 24 heures seulement, des étudiants transforment leurs idées en prototypes concrets, développent des compétences pratiques et créent des liens durables. Plus qu’une compétition, c’est une expérience de découverte, de résilience et de croissance. Chaque année, des centaines d’étudiants se réunissent au cœur de Montréal pour une journée intense de créativité, de code et de caféine. ConUHacks est l’événement phare de Concordia — un rendez-vous où développeurs, designers et esprits visionnaires s’allient pour résoudre des défis réels. Que vous soyez débutant ou expert, chacun y trouve sa place.",
         others: {
           date: "6-7 février 2027",
-          location: "Université Concordia, Montréal",
+          location: `${johnMolsonBuilding}, ${johnMolsonBuildingAddress}`,
           duration: "24 heures",
           theme: "Innovation et collaboration",
           registration: "Ouverture Maintenant",
@@ -521,6 +524,8 @@ export const fr = {
       concordia_address: "Université Concordia, Montréal",
       jmsb: "Université Concordia (John Molson MB)",
       jmsb_address: "1455 boulevard de Maisonneuve, Montréal",
+      johnMolsonBuilding,
+      johnMolsonBuildingAddress,
       hall: "H-1011 (Pavillon Hall, Campus SGW)",
       hallBuilding: "Pavillon Hall, Campus SGW",
       floor: "H-1032 (10e étage)",
